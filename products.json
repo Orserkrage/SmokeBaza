@@ -145,7 +145,7 @@
       { "name": "Plume Pink", "inStock": true },
       { "name": "Plume Blue", "inStock": true },
       { "name": "Jelly Blue", "inStock": true },
-      { "name": "Jelly Pink", "inStock": true }
+      { "name": "Jelly Pink", "inStock": false }
     ],
     "badge": null
   },
