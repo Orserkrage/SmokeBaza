@@ -145,18 +145,18 @@
       { "name": "Plume Pink", "inStock": true },
       { "name": "Plume Blue", "inStock": true },
       { "name": "Jelly Blue", "inStock": true },
-      { "name": "Jelly Pink", "inStock": false }
+      { "name": "Jelly Pink", "inStock": true }
     ],
     "badge": null
   },
   {
     "id": 8,
     "title": "Xros 6",
-    "sub": "Ожидаем!",
+    "sub": "",
     "category": "Pod - Системы",
     "image": "images/z6.jpg",
     "retail": 2500,
-    "stock": false,
+    "stock": true,
     "wholesale": [
       { "min": 5000, "price": 2400 },
       { "min": 10000, "price": 2300 },
@@ -165,6 +165,7 @@
     ],
     "optionsType": "colors",
     "options": [
+      { "name": "Black", "inStock": true },
       { "name": "Slate Black", "inStock": true },
       { "name": "Scorching Cloud", "inStock": true },
       { "name": "Aurora Blue", "inStock": true }
