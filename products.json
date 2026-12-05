@@ -311,7 +311,6 @@
     ],
     "optionsType": "flavors",
     "options": [
-      { "name": "Вишнёвая косточка кола", "inStock": true },
       { "name": "Банан с клубникой и сливками", "inStock": true },
       { "name": "Ананасовый джем с манго", "inStock": true },
       { "name": "Лимонно-лаймовая кола", "inStock": true },
