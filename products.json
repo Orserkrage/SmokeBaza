@@ -233,7 +233,7 @@
       { "name": "Персик черная смородина", "inStock": true },
       { "name": "Ледяной энергетик", "inStock": true },
       { "name": "Ежевика арбуз", "inStock": false },
-      { "name": "Лимонный скитлс", "inStock": true },
+      { "name": "Лимонный скитлс", "inStock": false },
       { "name": "Яблоко маракуйя", "inStock": true },
       { "name": "Крыжовник малина смородина", "inStock": true },
       { "name": "Ананас малина", "inStock": true },
