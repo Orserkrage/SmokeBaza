@@ -235,7 +235,7 @@
       { "name": "Ежевика арбуз", "inStock": false },
       { "name": "Лимонный скитлс", "inStock": false },
       { "name": "Яблоко маракуйя", "inStock": true },
-      { "name": "Крыжовник малина смородина", "inStock": true },
+      { "name": "Крыжовник малина смородина", "inStock": false },
       { "name": "Ананас малина", "inStock": true },
       { "name": "Груша виноград", "inStock": true },
       { "name": "Морозные лесные ягоды", "inStock": false },
